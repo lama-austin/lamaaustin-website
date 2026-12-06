@@ -11,3 +11,7 @@ we will meet for breakfast  by 11 am ,then ride to meet with the caravan to deli
 bring a 1 or 2 unwrapped toy to donate to this great cause. 🙏🙏🙏
 place to have breakfast will be added to this as soon as we find a good place.
 some memebers a re fairly new to lama Austin, but this toy run we have been supporting it for the last 5  or 6 years.
+
+https://maps.app.goo.gl/FMpuV14Bx5ad6UaGA?g_st=aw
+
+we will meet here at 11 am.
